@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags for SEO and Accessibility -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan Your Trip to Kenya: Fill out our form to receive personalized travel recommendations based on your interests, schedule, and budget.">
+    <meta name="keywords" content="Kenya travel planning, trip planning, travel form, Kenya vacation, safari planning">
+    <meta name="author" content="Kenya Travel Guide">
+    
+    <!-- Page Title -->
+    <title>Plan Your Trip to Kenya - Customize Your Travel Experience</title>
+    
+    <!-- External Style Sheet -->
+    <link rel="stylesheet" href="Final.css">
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation Menu -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="logo-container">
+            <a href="index.html" class="logo-link" aria-label="Kenya Travel Guide Home">
+                <img src="Assets/logo.svg" alt="Kenya Wildlife Safari Logo" class="logo-svg">
+            </a>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-kenya.html">Discover Kenya</a></li>
+            <li><a href="top-destinations.html">Top Destinations</a></li>
+            <li><a href="kenyan-cuisine.html">Kenyan Cuisine</a></li>
+            <li><a href="culture-traditions.html">Culture & Traditions</a></li>
+            <li><a href="travel-tips.html">Travel Tips</a></li>
+            <li><a href="plan-your-trip.html">Plan Your Trip</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="container">
+            <h1>Plan Your Trip to Kenya</h1>
+            <p>Fill out the form below and we will help you customize your travel experience. Receive recommendations based on your interests, schedule, and budget.</p>
+        </section>
+        
+        <!-- Trip Planning Form -->
+        <section class="container section">
+            <form action="#" method="post" id="trip-planning-form">
+                <!-- Field 1: Full Name -->
+                <div class="form-group">
+                    <label for="fullname">Full Name <span aria-label="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="fullname" 
+                        name="fullname" 
+                        required 
+                        aria-required="true"
+                        placeholder="Enter your full name">
+                </div>
+                
+                <!-- Field 2: Email Address -->
+                <div class="form-group">
+                    <label for="email">Email Address <span aria-label="required">*</span></label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        aria-required="true"
+                        placeholder="your.email@example.com">
+                </div>
+                
+                <!-- Field 3: Preferred Travel Dates -->
+                <div class="form-group">
+                    <label for="travel-dates">Preferred Travel Dates <span aria-label="required">*</span></label>
+                    <input 
+                        type="date" 
+                        id="travel-dates" 
+                        name="travel-dates" 
+                        required 
+                        aria-required="true"
+                        aria-describedby="dates-help">
+                    <small id="dates-help" style="display: block; margin-top: 0.5rem; color: #666;">
+                        Select your preferred start date for your trip
+                    </small>
+                </div>
+                
+                <!-- Field 4: Trip Duration -->
+                <div class="form-group">
+                    <label for="duration">Trip Duration <span aria-label="required">*</span></label>
+                    <select id="duration" name="duration" required aria-required="true">
+                        <option value="">Select duration</option>
+                        <option value="3-5">3-5 days</option>
+                        <option value="6-10">6-10 days</option>
+                        <option value="11-14">11-14 days</option>
+                        <option value="15+">15+ days</option>
+                    </select>
+                </div>
+                
+                <!-- Field 5: Interests-->
+                <fieldset class="form-group">
+                    <legend>Interests <span aria-label="required">*</span> (Select all that apply)</legend>
+                    <div style="margin-top: 1rem;">
+                        <label for="interest-wildlife" style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                            <input 
+                                type="checkbox" 
+                                id="interest-wildlife" 
+                                name="interests" 
+                                value="wildlife"
+                                required
+                                aria-required="true">
+                            <span>Wildlife & Safari</span>
+                        </label>
+                        <label for="interest-beaches" style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                            <input 
+                                type="checkbox" 
+                                id="interest-beaches" 
+                                name="interests" 
+                                value="beaches">
+                            <span>Beaches & Coastal Activities</span>
+                        </label>
+                        <label for="interest-culture" style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                            <input 
+                                type="checkbox" 
+                                id="interest-culture" 
+                                name="interests" 
+                                value="culture">
+                            <span>Culture & Traditions</span>
+                        </label>
+                        <label for="interest-food" style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                            <input 
+                                type="checkbox" 
+                                id="interest-food" 
+                                name="interests" 
+                                value="food">
+                            <span>Food & Cuisine</span>
+                        </label>
+                        <label for="interest-adventure" style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                            <input 
+                                type="checkbox" 
+                                id="interest-adventure" 
+                                name="interests" 
+                                value="adventure">
+                            <span>Adventure & Hiking</span>
+                        </label>
+                    </div>
+                </fieldset>
+                
+                <!-- Field 6: Budget Range -->
+                <div class="form-group">
+                    <label for="budget">Budget Range</label>
+                    <select id="budget" name="budget">
+                        <option value="">Select budget range (optional)</option>
+                        <option value="budget">Budget ($500-$1,500)</option>
+                        <option value="mid-range">Mid-Range ($1,500-$3,500)</option>
+                        <option value="luxury">Luxury ($3,500+)</option>
+                    </select>
+                </div>
+                
+                <!-- Field 7: Number of Travelers -->
+                <div class="form-group">
+                    <label for="travelers">Number of Travelers</label>
+                    <input 
+                        type="number" 
+                        id="travelers" 
+                        name="travelers" 
+                        min="1" 
+                        max="20"
+                        placeholder="1">
+                </div>
+                
+                <!-- Field 8: Additional Notes -->
+                <div class="form-group">
+                    <label for="notes">Additional Notes / Questions</label>
+                    <textarea 
+                        id="notes" 
+                        name="notes" 
+                        rows="5"
+                        placeholder="Tell us about any specific requirements, questions, or special requests..."></textarea>
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn">Submit Trip Planning Request</button>
+                    <button type="reset" class="btn btn-secondary" style="margin-left: 1rem;">Clear Form</button>
+                </div>
+                
+                <p><small><span aria-label="required">*</span> indicates required fields</small></p>
+            </form>
+        </section>
+        
+        <!-- Additional Information Section -->
+        <section class="container section">
+            <h2>What Happens Next?</h2>
+            <p>After you submit your trip planning form, our travel experts will review your preferences and create a personalized itinerary tailored to your interests, schedule, and budget. You'll receive:</p>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li>Customized travel recommendations</li>
+                <li>Suggested itineraries based on your interests</li>
+                <li>Accommodation suggestions</li>
+                <li>Activity and tour recommendations</li>
+                <li>Budget estimates and travel tips</li>
+            </ul>
+            
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2025 Kenya Travel Guide. All rights reserved.</p>
+        <p>Explore the beauty and culture of Kenya</p>
+    </footer>
+</body>
+</html>
